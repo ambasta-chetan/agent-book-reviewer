@@ -1,0 +1,5 @@
+Sample ebook content
+====================
+
+This is a sample ebook used by the download API.
+Replace this text file with real ebooks (PDF/EPUB) in production.
